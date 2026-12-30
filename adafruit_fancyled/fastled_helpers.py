@@ -118,7 +118,7 @@ def ColorFromPalette(pal, pos, brightness=255, blend=False):
 
     color = fancy.palette_lookup(pal, pos)
 
-    if brightness < 1.0:
+    if brightness < 255:
         brightness /= 255.0
         if isinstance(color, fancy.CHSV):
             color = fancy.CRGB(color)
