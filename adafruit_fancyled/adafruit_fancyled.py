@@ -338,7 +338,7 @@ def mix(color1: Union[CRGB, CHSV], color2: Union[CRGB, CHSV], weight2: float = 0
     :returns: `CRGB` color in most cases, `CHSV` if both inputs are `CHSV`.
     """
 
-    clamp(weight2, 0.0, 1.0)
+    weight2 = clamp(weight2, 0.0, 1.0)
     weight1: float = 1.0 - weight2
 
     if isinstance(color1, CHSV):
