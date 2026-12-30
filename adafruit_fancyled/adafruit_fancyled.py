@@ -138,7 +138,7 @@ class CRGB:
         :rtype: integer or 4-tuple.
         """
 
-        if white:
+        if white is not None:
             # So really this is a quick-fix to the FancyLED + RGBW NeoPixel
             # combination, which is rare and has only come up once. But if
             # this were to become a common thing in the future, a generally
